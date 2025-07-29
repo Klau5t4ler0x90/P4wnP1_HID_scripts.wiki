@@ -3,5 +3,5 @@
 - [[Home]]
 - [[Installation]]
 - [[Usage Exfiltration Server]]
-- [[Payload Examples]]
+- [[Payload Templates]]
 - [[Advanced Features]]
