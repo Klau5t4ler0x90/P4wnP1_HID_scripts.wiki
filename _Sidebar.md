@@ -2,6 +2,6 @@
 
 - [[Home]]
 - [[Installation]]
-- [[Usage]]
+- [[Usage Exfiltration Server]]
 - [[Payload Examples]]
 - [[Advanced Features]]
